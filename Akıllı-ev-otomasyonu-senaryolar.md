@@ -1,0 +1,1 @@
+Bu bölümde, akıllı ev otomasyonu için hazırladığım senaryolar yer alacak.
